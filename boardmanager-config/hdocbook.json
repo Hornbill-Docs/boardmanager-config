@@ -4,7 +4,7 @@
   "description": "Guide to help install and setup Board Manager",
   "publicSource": "https://github.com/Hornbill-Docs/boardmanager-config.git",
   "productFamily": "com.hornbill.boardmanager",
-  "version": "0.0.22",
+  "version": "1.0.0",
   "audience": [
     "public"
   ],
@@ -48,8 +48,25 @@
             "link": "boardmanager-config/customize/auto-tasks"
           },
           {
-            "text": "Workflow",
-            "link": "boardmanager-config/customize/workflow"
+            "text": "Automation",
+            "items":[
+              {
+                "text": "Overview",
+                "link": "boardmanager-config/customize/workflow"
+              },
+{
+                "text": "Board automation",
+                "link": "boardmanager-config/customize/board-automation"
+              },
+              {
+                "text": "Lane automation",
+                "link": "boardmanager-config/customize/lane-automation"
+              },
+              {
+                "text": "Card automation",
+                "link": "boardmanager-config/customize/card-automation"
+              }
+            ]           
           },
           {
             "text": "Translations",
