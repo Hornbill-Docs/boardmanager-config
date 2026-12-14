@@ -8,7 +8,7 @@ The Translation option provides the ability to translate individual strings of t
 All the translation strings available here are related to the Board Manager application only.  Each Hornbill application has its own area for providing translations as well as the platform and portals.
 
 * [Platform User Interface Translations](/esp-config/internationalization/user-interface-translations).
-* [Customer Portal](/esp-config/customize/customer-portal-setup#translations)
+* [Customer Portal](/esp-config/customize/customer-portal/configure-customer-portal#translations)
 * [Employee Portal](/esp-config/customize/employee-portal/employee-portal-configuration#translations)
 
 ## Accessing Board Manager Translations
